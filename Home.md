@@ -1,1 +1,1 @@
-![效果截图](https://pan.baidu.com/disk/home?errno=0&errmsg=Auth%20Login%20Sucess&&bduss=&ssnerror=0#list/vmode=list&path=%2Fgithub%2Fimage)Welcome to the WeChatTab wiki!
+![效果图](https://github.com/Zachary46/WeChatTab/blob/master/screenshots/demo1.gif)
